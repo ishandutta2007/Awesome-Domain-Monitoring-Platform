@@ -75,6 +75,8 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - **[Self-hosted domain & certificate monitors](https://github.com/neok0/domain-monitor)**   [![GitHub stars](https://img.shields.io/github/stars/neok0/domain-monitor?style=social&color=white)](https://github.com/neok0/domain-monitor/stargazers)
   Free domain and certificate monitoring systems that watch for newly registered look-alike domains and certificate issuance events (often via certstream).
 
+- **[SiteWatcher](https://github.com/NikKurkov/sitewatcher)** — Self-hosted monitoring for owned websites and domains, including HTTP availability, DNS, DNSBL, TLS certificates and registration expiry.
+
 ### Additional Strong Open-Source Options
 
 - **crt.sh** and public CT log search interfaces combined with local monitors.
